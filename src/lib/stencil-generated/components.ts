@@ -4,10 +4,11 @@ import { ChangeDetectionStrategy, ChangeDetectorRef, Component, ElementRef, NgZo
 
 import { ProxyCmp } from './angular-component-lib/utils';
 
-import { Components } from '@accretion/core';
+import type { Components } from '@accretion/core/dist/components';
 
-
+import { defineCustomElement as defineAccretionButton } from '@accretion/core/dist/components/accretion-button.js';
 @ProxyCmp({
+  defineCustomElementFn: defineAccretionButton,
   inputs: ['disabled', 'variant']
 })
 @Component({
@@ -16,6 +17,7 @@ import { Components } from '@accretion/core';
   template: '<ng-content></ng-content>',
   // eslint-disable-next-line @angular-eslint/no-inputs-metadata-property
   inputs: ['disabled', 'variant'],
+  standalone: true
 })
 export class AccretionButton {
   protected el: HTMLAccretionButtonElement;

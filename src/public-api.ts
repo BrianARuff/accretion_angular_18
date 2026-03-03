@@ -1,3 +1,2 @@
-export * from './lib/stencil-generated/components';
-export * from './lib/stencil-generated';
+export * from './lib/components';
 export * from './lib/accretion-angular.module';

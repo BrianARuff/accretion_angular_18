@@ -1,8 +1,8 @@
 import { NgModule } from '@angular/core';
-import { DIRECTIVES } from './stencil-generated';
+import { AccretionButton } from './components';
 
 @NgModule({
-  declarations: [...DIRECTIVES],
-  exports: [...DIRECTIVES]
+  imports: [AccretionButton],
+  exports: [AccretionButton]
 })
 export class AccretionAngularModule {}
